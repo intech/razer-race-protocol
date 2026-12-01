@@ -1,6 +1,6 @@
-# razer-race-protocol
+# Razer race protocol
 
-Protocol notes and an Android app for controlling Razer headset lighting over Bluetooth LE, without the vendor software and without Windows. Reverse engineered from a Razer Kraken V4; the protocol itself is the subject here.
+Protocol notes and an Android app for controlling headset lighting over Bluetooth LE, without vendor software and without Windows. Reverse engineered from a Razer Kraken V4; the protocol itself is the subject here.
 
 <p align="center"><img src="docs/hero.svg" alt="Headset with the wheel effect" width="480"></p>
 
