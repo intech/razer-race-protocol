@@ -1,0 +1,12 @@
+# Rootless access to the Razer Kraken V4 hidraw node (1532:056b).
+# The user must be in the plugdev group (it usually already is).
+#
+# Install:
+#   sudo cp udev/99-razer-kraken-v4.rules /etc/udev/rules.d/
+#   sudo udevadm control --reload-rules
+#   sudo udevadm trigger --attr-match=idVendor=1532
+#   (or simply replug the headset)
+#
+# Check: ls -l /dev/hidraw6  -> the group must become plugdev, mode 660
+
+KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1532", ATTRS{idProduct}=="056b", MODE="0660", GROUP="plugdev", TAG+="uaccess"

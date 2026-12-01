@@ -1,0 +1,12 @@
+[package]
+name = "kraken-rgb"
+version = "1.0.0"
+edition = "2021"
+description = "RGB lighting control for the Razer Kraken V4 on Linux via HID LampArray"
+
+[[bin]]
+name = "kraken-rgb"
+path = "src/main.rs"
+
+[dependencies]
+libc = "0.2"

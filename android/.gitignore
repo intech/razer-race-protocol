@@ -1,0 +1,4 @@
+.gradle-docker/
+.gradle/
+app/build/
+build/

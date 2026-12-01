@@ -1,0 +1,22 @@
+# Gradle
+.gradle/
+android/.gradle/
+android/.gradle-docker/
+**/build/
+
+# Local SDK and signing material
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# Rust
+target/
+
+# Editors and OS
+.idea/
+*.iml
+.DS_Store
+
+# Scratch work
+.tmp/
