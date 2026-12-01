@@ -1,8 +1,8 @@
-# Razer Kraken V4 lighting control over Bluetooth LE
+# razer-race-protocol
 
-An Android app that controls the RGB lighting of a Razer Kraken V4 headset over Bluetooth LE, without Razer Synapse and without Windows.
+Protocol notes and an Android app for controlling Razer headset lighting over Bluetooth LE, without the vendor software and without Windows. Reverse engineered from a Razer Kraken V4; the protocol itself is the subject here.
 
-<p align="center"><img src="docs/hero.svg" alt="Razer Kraken V4 with the wheel effect" width="480"></p>
+<p align="center"><img src="docs/hero.svg" alt="Headset with the wheel effect" width="480"></p>
 
 ## Why
 
