@@ -2,7 +2,7 @@
 
 An Android app that controls the RGB lighting of a Razer Kraken V4 headset over Bluetooth LE, without Razer Synapse and without Windows.
 
-![Razer Kraken V4 with the wheel effect](docs/hero.svg)
+<p align="center"><img src="docs/hero.svg" alt="Razer Kraken V4 with the wheel effect" width="480"></p>
 
 ## Why
 
